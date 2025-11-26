@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+payload.json
+response.json
+.venv
+.pytest_cache
+*.log
+*.sqlite3
+model.pth
+config/

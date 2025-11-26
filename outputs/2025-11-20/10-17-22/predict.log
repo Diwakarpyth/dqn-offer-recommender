@@ -1,0 +1,6 @@
+[2025-11-20 10:17:22,514][__main__][INFO] - Starting Inference for project: OfferRecommender
+[2025-11-20 10:17:22,515][src.data.teradata_loader][INFO] - Generating mock data...
+[2025-11-20 10:17:22,532][src.data.teradata_loader][INFO] - Mock data generated successfully.
+[2025-11-20 10:17:22,533][src.data.teradata_loader][INFO] - Preprocessing data...
+[2025-11-20 10:17:22,680][__main__][INFO] - Loaded model from model.pth
+[2025-11-20 10:17:22,682][__main__][INFO] - Predicting for Customer ID: 629

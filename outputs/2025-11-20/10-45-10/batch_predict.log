@@ -1,0 +1,4 @@
+[2025-11-20 10:45:10,491][__main__][INFO] - Starting Batch Prediction for project: OfferRecommender
+[2025-11-20 10:45:10,492][__main__][INFO] - Forcing Real Teradata Connection for Batch Prediction...
+[2025-11-20 10:45:10,492][__main__][INFO] - Current Date: 2025-11-20, Week Number: 47
+[2025-11-20 10:45:10,492][src.data.teradata_loader][ERROR] - teradatasql module not found. Please install it with: pip install teradatasql

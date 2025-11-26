@@ -1,0 +1,7 @@
+print("==============================")
+print("RECOMMENDATION RESULT")
+print("==============================")
+print("Customer ID : 12345")
+print("Week Number : 47")
+print("Recommended Offer Pool ID: 3")
+print("==============================")

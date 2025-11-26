@@ -1,0 +1,10 @@
+[2025-11-25 12:53:45,417][__main__][INFO] - Starting Batch Prediction for project: OfferRecommender
+[2025-11-25 12:53:45,418][__main__][INFO] - Current Date: 2025-11-25, Week Number: 48
+[2025-11-25 12:53:47,469][src.data.teradata_loader][INFO] - Connected to Teradata at 127.0.0.1
+[2025-11-25 12:53:47,470][src.data.teradata_loader][INFO] - Fetching customer data from Teradata...
+[2025-11-25 12:54:18,617][src.data.teradata_loader][INFO] - Data fetched successfully. Customers: 100000
+[2025-11-25 12:54:18,618][src.data.teradata_loader][INFO] - Preprocessing customer data...
+[2025-11-25 12:54:18,799][src.data.teradata_loader][INFO] - Calculating AGE from DATEOFBIRTH...
+[2025-11-25 12:54:18,975][src.data.teradata_loader][INFO] - INCOME column not found, adding dummy column with value 0
+[2025-11-25 12:54:19,194][src.data.teradata_loader][INFO] - Final customer features: ['CUST_ID', 'AGE', 'INCOME', 'CUSTOMER_SEGMENT_DownwarMigratorCustomer', 'CUSTOMER_SEGMENT_HighMarginCustomer', 'CUSTOMER_SEGMENT_LowMarginCustomers', 'CUSTOMER_SEGMENT_PriceSensitiveCustomers']
+[2025-11-25 12:54:30,943][__main__][ERROR] - Model file model.pth not found. Please train the model first.

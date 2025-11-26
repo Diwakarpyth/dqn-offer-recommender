@@ -1,0 +1,57 @@
+project_name: OfferRecommender
+seed: 42
+device: cuda
+debug: false
+teradata:
+  host: 127.0.0.1
+  username: dbc
+  password: dbc
+  database: DEV_DIWAKAR
+  chunk_size: 1000000
+env:
+  id: OfferRecommendation-v0
+  num_envs: 4
+  frame_stack: 4
+  gamma: 0.99
+recommender:
+  n_customers: 1000
+  n_offers: 500
+  n_features: 20
+  max_steps: 50
+algo:
+  name: dqn
+  dqn:
+    lr: 1.0e-05
+    batch_size: 64
+    buffer_size: 100000
+    learning_starts: 1000
+    target_update_interval: 1000
+    train_freq: 4
+    gradient_steps: 1
+    exploration_fraction: 0.1
+    exploration_final_eps: 0.05
+    n_step: 3
+  ppo:
+    lr: 0.0003
+    n_steps: 2048
+    batch_size: 64
+    n_epochs: 10
+    gamma: 0.99
+    gae_lambda: 0.95
+    clip_range: 0.2
+    ent_coef: 0.0
+    vf_coef: 0.5
+    max_grad_norm: 0.5
+  sac:
+    lr: 0.0003
+    buffer_size: 1000000
+    batch_size: 256
+    tau: 0.005
+    gamma: 0.99
+    train_freq: 1
+    gradient_steps: 1
+    ent_coef: auto
+per:
+  alpha: 0.6
+  beta_start: 0.4
+  beta_frames: 100000
